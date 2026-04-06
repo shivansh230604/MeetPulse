@@ -206,4 +206,4 @@ MIT License
 
 ---
 
-**Built with ❤️ - NeatPulse: Connecting Organizers and Seekers**
+**Built with ❤️ - MeetPulse: Connecting Organizers and Seekers**
